@@ -1,0 +1,68 @@
+body {
+  background-color: #121212;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.player {
+  width: 350px;
+  background-color: #181818;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.song-info h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.song-info h3 {
+  margin: 5px 0 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: #1db954;
+  font-size: 24px;
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  color: #1ed760;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+#progress {
+  width: 60%;
+}
+
+.volume-container {
+  margin-top: 15px;
+}
+.logo{
+  font-weight:800;
+  color:var(--accent);
+  font-size:20px;
+  letter-spacing:1px;
+  text-transform:lowercase;
+}
+
+.container{
+  width:100%;
+  max-width:760px;
+  padding:24px;
+}
